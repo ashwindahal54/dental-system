@@ -1,0 +1,14 @@
+{
+  "classes": [
+    "Caries",
+    "Healthy_Teeth",
+    "Fractured_Teeth",
+    "Impacted_Teeth",
+    "Infection"
+  ],
+  "image_size": [
+    224,
+    224
+  ],
+  "model_path": "D:\\Dental_Checkup_System\\models\\dental_cnn_model.keras"
+}

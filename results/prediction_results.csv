@@ -1,0 +1,2 @@
+image,predicted_class,confidence,top_predictions
+dataset/organized_original/Caries/Caries_100_8cddca30.jpg,Impacted_Teeth,0.25928,"[{""class"": ""Impacted_Teeth"", ""confidence"": 0.2592799663543701}, {""class"": ""Caries"", ""confidence"": 0.2563081681728363}]"

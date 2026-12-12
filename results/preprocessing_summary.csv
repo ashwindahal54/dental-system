@@ -1,0 +1,6 @@
+class,processed_images,corrupt_images,duplicates_skipped
+Caries,119,0,0
+Healthy_Teeth,223,0,0
+Fractured_Teeth,13,0,0
+Impacted_Teeth,87,0,0
+Infection,23,0,0

@@ -1,0 +1,37 @@
+{
+  "epochs_requested": 15,
+  "epochs_completed": 7,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "seed": 42,
+  "train_counts": {
+    "Caries": 83,
+    "Healthy_Teeth": 156,
+    "Fractured_Teeth": 9,
+    "Impacted_Teeth": 60,
+    "Infection": 16
+  },
+  "validation_counts": {
+    "Caries": 17,
+    "Healthy_Teeth": 33,
+    "Fractured_Teeth": 1,
+    "Impacted_Teeth": 13,
+    "Infection": 3
+  },
+  "test_counts": {
+    "Caries": 19,
+    "Healthy_Teeth": 34,
+    "Fractured_Teeth": 3,
+    "Impacted_Teeth": 14,
+    "Infection": 4
+  },
+  "class_weights": {
+    "Caries": 0.7807,
+    "Healthy_Teeth": 0.4154,
+    "Fractured_Teeth": 7.2,
+    "Impacted_Teeth": 1.08,
+    "Infection": 4.05
+  },
+  "test_loss": 1.5625022649765015,
+  "test_accuracy": 0.45945945382118225
+}

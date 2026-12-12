@@ -1,0 +1,17 @@
+FINAL TEST REPORT
+============================================================
+
+Test loss: 1.5625
+Test accuracy: 0.4595
+
+                 precision    recall  f1-score   support
+
+         Caries       0.00      0.00      0.00        19
+  Healthy_Teeth       0.46      1.00      0.63        34
+Fractured_Teeth       0.00      0.00      0.00         3
+ Impacted_Teeth       0.00      0.00      0.00        14
+      Infection       0.00      0.00      0.00         4
+
+       accuracy                           0.46        74
+      macro avg       0.09      0.20      0.13        74
+   weighted avg       0.21      0.46      0.29        74
