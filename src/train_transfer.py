@@ -187,7 +187,7 @@ def count_images_per_class(folder):
     return counts
 
 
-def class_weights_from_counts(counts):
+def class_weights_from_counts(counts, max_weight=None):
     total = sum(counts.values())
 
     if total == 0:
@@ -198,6 +198,11 @@ def class_weights_from_counts(counts):
     for index, count in counts.items():
         if count == 0:
             weights[index] = 1.0
+        elif max_weight is not None:
+            weights[index] = min(
+                total / (len(counts) * count),
+                max_weight,
+            )
         else:
             weights[index] = total / (len(counts) * count)
 
@@ -547,6 +552,12 @@ def main():
         help="AdamW weight decay during fine-tuning, default 0.0001",
     )
     parser.add_argument(
+        "--max-class-weight",
+        type=float,
+        default=3.0,
+        help="Cap on per-class loss weights to stabilise training, default 3.0",
+    )
+    parser.add_argument(
         "--dropout",
         type=float,
         default=0.25,
@@ -592,6 +603,9 @@ def main():
     if not 0 < args.unfreeze_fraction <= 1:
         raise ValueError("unfreeze-fraction must be in (0, 1]")
 
+    if args.max_class_weight <= 0:
+        raise ValueError("max-class-weight must be greater than zero")
+
     set_seeds(args.seed)
     os.makedirs(MODELS_DIR, exist_ok=True)
     os.makedirs(RESULTS_DIR, exist_ok=True)
@@ -619,7 +633,10 @@ def main():
     for index, class_name in enumerate(CLASSES):
         print(f"{class_name}: train={train_counts[index]}")
 
-    class_weights = class_weights_from_counts(train_counts)
+    class_weights = class_weights_from_counts(
+        train_counts,
+        max_weight=args.max_class_weight,
+    )
     print("\nClass weights:")
     for index, weight in class_weights.items():
         print(f"  {CLASSES[index]}: {weight:.4f}")
@@ -815,6 +832,7 @@ def main():
         "lr_finetune": args.lr_finetune,
         "unfreeze_fraction": args.unfreeze_fraction,
         "weight_decay": args.weight_decay,
+        "max_class_weight": args.max_class_weight,
         "label_smoothing": 0.1,
         "tta_passes": max(1, args.tta_passes),
         "seed": args.seed,

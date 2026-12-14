@@ -25,6 +25,7 @@ MODEL_PATH = os.path.join(MODELS_DIR, "dental_cnn_model.keras")
 TRANSFER_MODEL_PATH = os.path.join(MODELS_DIR, "dental_transfer_model.keras")
 LABELS_PATH = os.path.join(MODELS_DIR, "class_labels.json")
 
+
 # Classification categories
 CLASSES = [
     "Caries",
