@@ -1,0 +1,17 @@
+{
+  "model": "yolo11n.pt",
+  "name": "yolo11n",
+  "epochs": 15,
+  "patience": 8,
+  "imgsz": 640,
+  "batch": 16,
+  "device": "cpu",
+  "metrics": {
+    "metrics/precision(B)": 0.6009998961923394,
+    "metrics/recall(B)": 0.29389107017013993,
+    "metrics/mAP50(B)": 0.22956010880780617,
+    "metrics/mAP50-95(B)": 0.13640151532721054,
+    "fitness": 0.13640151532721054
+  },
+  "best_weights": "runs/detect/yolo11n/weights/best.pt"
+}

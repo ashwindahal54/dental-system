@@ -1,0 +1,6 @@
+class,precision,recall,AP50_95
+Healthy Teeth,0.3375,0.313953488372093,0.09483301089151588
+Caries,0.0,0.0,0.0
+Impacted Teeth,0.75,0.7714285714285715,0.39836844896590656
+Infection,0.0,0.0,0.0
+Fractured Teeth,0.0,0.0,0.0

@@ -1,0 +1,8 @@
+# Inference service configuration.
+api_url: http://127.0.0.1:8000
+detection_weights: runs/detect/yolo11s/weights/best.pt
+classification_weights: models/classification/vit_small/best.pt
+conf: 0.25
+iou: 0.5
+max_upload_mb: 10
+allowed_suffixes: [".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff"]

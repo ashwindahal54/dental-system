@@ -1,0 +1,89 @@
+{
+  "model_name": "resnet50",
+  "name": "smoke_clf",
+  "best_epoch": 1,
+  "best_val_macro_f1": 0.49954653282488704,
+  "epochs_run": 1,
+  "pos_weight": [
+    1.0,
+    1.0,
+    1.0,
+    5.264151096343994,
+    10.0
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.8857616459030703,
+      "val": {
+        "per_class": [
+          {
+            "class": "Healthy Teeth",
+            "support": 69,
+            "precision": 0.9857142857142858,
+            "recall": 1.0,
+            "f1": 0.9928057553956835,
+            "auc": 0.5652173913043478,
+            "tp": 69,
+            "fp": 1,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Caries",
+            "support": 34,
+            "precision": 0.4857142857142857,
+            "recall": 1.0,
+            "f1": 0.6538461538461539,
+            "auc": 0.5800653594771242,
+            "tp": 34,
+            "fp": 36,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Impacted Teeth",
+            "support": 26,
+            "precision": 0.37142857142857144,
+            "recall": 1.0,
+            "f1": 0.5416666666666666,
+            "auc": 0.5192307692307692,
+            "tp": 26,
+            "fp": 44,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Infection",
+            "support": 9,
+            "precision": 0.15,
+            "recall": 0.6666666666666666,
+            "f1": 0.24489795918367346,
+            "auc": 0.6029143897996357,
+            "tp": 6,
+            "fp": 34,
+            "tn": 27,
+            "fn": 3
+          },
+          {
+            "class": "Fractured Teeth",
+            "support": 4,
+            "precision": 0.037037037037037035,
+            "recall": 0.25,
+            "f1": 0.06451612903225806,
+            "auc": 0.2727272727272727,
+            "tp": 1,
+            "fp": 26,
+            "tn": 40,
+            "fn": 3
+          }
+        ],
+        "macro_f1": 0.49954653282488704,
+        "mean_auc": 0.5080310365078299,
+        "hamming_loss": 0.42,
+        "subset_accuracy": 0.0,
+        "threshold": 0.5
+      }
+    }
+  ]
+}

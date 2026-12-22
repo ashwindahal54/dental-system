@@ -1,0 +1,42 @@
+{
+  "model": "rtdetr_l",
+  "split": "val",
+  "weights": "runs/detect/rtdetr_l/weights/best.pt",
+  "mAP50": 0.0,
+  "mAP50_95": 0.0,
+  "mAP75": 0.0,
+  "mean_precision": 0.0,
+  "mean_recall": 0.0,
+  "per_class": [
+    {
+      "class": "Healthy Teeth",
+      "precision": 0.0,
+      "recall": 0.0,
+      "AP50_95": 0.0
+    },
+    {
+      "class": "Caries",
+      "precision": 0.0,
+      "recall": 0.0,
+      "AP50_95": 0.0
+    },
+    {
+      "class": "Impacted Teeth",
+      "precision": 0.0,
+      "recall": 0.0,
+      "AP50_95": 0.0
+    },
+    {
+      "class": "Infection",
+      "precision": 0.0,
+      "recall": 0.0,
+      "AP50_95": 0.0
+    },
+    {
+      "class": "Fractured Teeth",
+      "precision": 0.0,
+      "recall": 0.0,
+      "AP50_95": 0.0
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+split,classification_files,classification_groups,detection_images,detection_groups,cls_Healthy_Teeth,src_Healthy_Teeth,cls_Caries,src_Caries,cls_Impacted_Teeth,src_Impacted_Teeth,cls_Infection,src_Infection,cls_Fractured_Teeth,src_Fractured_Teeth
+train,332,160,419,162,158,415,85,286,62,235,17,78,10,39
+val,70,35,91,35,34,90,17,60,13,51,4,18,2,11
+test,63,34,94,34,31,90,17,68,12,50,2,13,1,11
