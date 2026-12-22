@@ -1,0 +1,5 @@
+a,b,phash_distance,thumb_corr
+Caries/65.jpg,Healthy_Teeth/128.jpg,7,0.9921
+Caries/65.jpg,Impacted_Teeth/128.jpg,7,0.9921
+Healthy_Teeth/128.jpg,Healthy_Teeth/65.jpg,7,0.9921
+Healthy_Teeth/65.jpg,Impacted_Teeth/128.jpg,7,0.9921

@@ -1,0 +1,65 @@
+# Data configuration for the dental OPG project.
+# All paths are relative to the repository root unless absolute.
+seed: 42
+
+# Raw data (read-only). The dataset ships in two layouts:
+#   - classification_root: one folder per class, full OPG images (JPG)
+#   - detection_root:     Ultralytics YOLO layout (images/ + labels/ .txt)
+raw_root: dataset
+classification_root: dataset/original
+detection_root: dataset/augmented
+
+# Derived / generated artifacts
+processed_dir: data/processed
+splits_dir: data/splits
+reports_dir: reports
+
+# Canonical class order used everywhere downstream (YOLO ids, model heads).
+# The order follows the project brief.
+classes:
+  - name: Healthy Teeth
+    folder: Healthy_Teeth
+  - name: Caries
+    folder: Caries
+  - name: Impacted Teeth
+    folder: Impacted_Teeth
+  - name: Infection
+    folder: Infection
+  - name: Fractured Teeth
+    folder: Fractured_Teeth
+
+# The shipped detection labels use a different, 6-class id space.
+# The mapping below is inferred from the data (folder <-> box co-occurrence) by
+# src/data/audit.py and verified there. It is declared here so downstream code
+# can convert to the canonical 0-4 ids after dropping the removed class.
+detection_source_classes:
+  "0": "Caries"
+  "1": "Infection"
+  "2": "Impacted Teeth"
+  "3": "Fractured Teeth"
+  "4": "BDC-BDR"        # broken-down crown/root, removed by the brief
+  "5": "Healthy Teeth"
+removed_class: "BDC-BDR"
+
+# Splitting
+split:
+  train: 0.70
+  val: 0.15
+  test: 0.15
+  # Group splitting must keep every label present in train where possible.
+  min_test_per_class: 1
+
+# Duplicate detection
+duplicates:
+  exact: sha256_decoded_pixels   # exact = identical decoded RGB pixels
+  phash_size: 8                  # 8x8 DCT hash -> 64-bit
+  phash_max_distance: 8          # Hamming distance for near-duplicate candidates
+  near_duplicate_min_corr: 0.97  # tightened gate: thumbnail correlation of accepted matches
+  contact_sheet_groups: 20
+
+# Image preprocessing (used by later phases; CLAHE is opt-in pending validation)
+preprocess:
+  resize: [640, 640]
+  clahe: false
+  clahe_clip_limit: 2.0
+  clahe_tile_grid: [8, 8]

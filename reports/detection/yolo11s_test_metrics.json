@@ -1,0 +1,42 @@
+{
+  "model": "yolo11s",
+  "split": "test",
+  "weights": "runs/detect/yolo11s/weights/best.pt",
+  "mAP50": 0.174520867206084,
+  "mAP50_95": 0.09900816392814185,
+  "mAP75": 0.10024996105641557,
+  "mean_precision": 0.4187462686567164,
+  "mean_recall": 0.20083333333333334,
+  "per_class": [
+    {
+      "class": "Healthy Teeth",
+      "precision": 0.2537313432835821,
+      "recall": 0.2125,
+      "AP50_95": 0.06646936598316004
+    },
+    {
+      "class": "Caries",
+      "precision": 1.0,
+      "recall": 0.041666666666666664,
+      "AP50_95": 0.019801980198019802
+    },
+    {
+      "class": "Impacted Teeth",
+      "precision": 0.84,
+      "recall": 0.75,
+      "AP50_95": 0.4087694734595294
+    },
+    {
+      "class": "Infection",
+      "precision": 0.0,
+      "recall": 0.0,
+      "AP50_95": 0.0
+    },
+    {
+      "class": "Fractured Teeth",
+      "precision": 0.0,
+      "recall": 0.0,
+      "AP50_95": 0.0
+    }
+  ]
+}

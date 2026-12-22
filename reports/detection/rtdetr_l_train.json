@@ -1,0 +1,17 @@
+{
+  "model": "rtdetr-l.pt",
+  "name": "rtdetr_l",
+  "epochs": 5,
+  "patience": 4,
+  "imgsz": 640,
+  "batch": 4,
+  "device": "cpu",
+  "metrics": {
+    "metrics/precision(B)": 0.004555083583039722,
+    "metrics/recall(B)": 0.3735548172757475,
+    "metrics/mAP50(B)": 0.01421977802661625,
+    "metrics/mAP50-95(B)": 0.004864133929802179,
+    "fitness": 0.004864133929802179
+  },
+  "best_weights": "runs/detect/rtdetr_l/weights/best.pt"
+}

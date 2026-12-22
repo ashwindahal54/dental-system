@@ -1,0 +1,6 @@
+path: data/processed/yolo
+train: train/images
+val: val/images
+test: test/images
+nc: 5
+names: ['Healthy Teeth', 'Caries', 'Impacted Teeth', 'Infection', 'Fractured Teeth']

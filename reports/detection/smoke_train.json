@@ -1,0 +1,17 @@
+{
+  "model": "yolo11n.pt",
+  "name": "smoke",
+  "epochs": 1,
+  "patience": 1,
+  "imgsz": 320,
+  "batch": 8,
+  "device": "cpu",
+  "metrics": {
+    "metrics/precision(B)": 0.20662691807590847,
+    "metrics/recall(B)": 0.17936759184164675,
+    "metrics/mAP50(B)": 0.01294080321671535,
+    "metrics/mAP50-95(B)": 0.0038651260416304035,
+    "fitness": 0.0038651260416304035
+  },
+  "best_weights": "runs/detect/smoke/weights/best.pt"
+}

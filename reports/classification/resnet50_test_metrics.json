@@ -1,0 +1,72 @@
+{
+  "per_class": [
+    {
+      "class": "Healthy Teeth",
+      "support": 60,
+      "precision": 0.9523809523809523,
+      "recall": 1.0,
+      "f1": 0.975609756097561,
+      "auc": 0.6722222222222223,
+      "tp": 60,
+      "fp": 3,
+      "tn": 0,
+      "fn": 0
+    },
+    {
+      "class": "Caries",
+      "support": 32,
+      "precision": 0.5079365079365079,
+      "recall": 1.0,
+      "f1": 0.6736842105263158,
+      "auc": 0.3941532258064516,
+      "tp": 32,
+      "fp": 31,
+      "tn": 0,
+      "fn": 0
+    },
+    {
+      "class": "Impacted Teeth",
+      "support": 24,
+      "precision": 0.38095238095238093,
+      "recall": 1.0,
+      "f1": 0.5517241379310345,
+      "auc": 0.4658119658119658,
+      "tp": 24,
+      "fp": 39,
+      "tn": 0,
+      "fn": 0
+    },
+    {
+      "class": "Infection",
+      "support": 4,
+      "precision": 0.05263157894736842,
+      "recall": 0.5,
+      "f1": 0.09523809523809523,
+      "auc": 0.3983050847457627,
+      "tp": 2,
+      "fp": 36,
+      "tn": 23,
+      "fn": 2
+    },
+    {
+      "class": "Fractured Teeth",
+      "support": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "auc": 0.8548387096774194,
+      "tp": 0,
+      "fp": 2,
+      "tn": 60,
+      "fn": 1
+    }
+  ],
+  "macro_f1": 0.45925123995860123,
+  "mean_auc": 0.5570662416527644,
+  "hamming_loss": 0.3619047619047619,
+  "subset_accuracy": 0.0,
+  "threshold": 0.5,
+  "model": "resnet50",
+  "split": "test",
+  "weights": "models/classification/resnet50/best.pt"
+}

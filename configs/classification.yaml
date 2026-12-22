@@ -1,0 +1,18 @@
+# Multi-label OPG classification configuration (Phase 4).
+seed: 42
+data_csv: data/splits/classification_split.csv
+groups_csv: data/splits/groups.csv
+image_root: dataset/original
+project: models/classification
+imgsz: 224
+models:
+  - resnet50
+  - vit_small_patch16_224
+epochs: 15
+patience: 5
+batch: 32
+lr: 0.0001
+weight_decay: 0.0001
+threshold: 0.5
+max_pos_weight: 10.0
+device: cpu

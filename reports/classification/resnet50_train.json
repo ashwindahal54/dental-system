@@ -1,0 +1,746 @@
+{
+  "model_name": "resnet50",
+  "name": "resnet50",
+  "best_epoch": 5,
+  "best_val_macro_f1": 0.5213846454142589,
+  "epochs_run": 10,
+  "pos_weight": [
+    1.0,
+    1.0,
+    1.0,
+    5.264151096343994,
+    10.0
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.893448915826269,
+      "val": {
+        "per_class": [
+          {
+            "class": "Healthy Teeth",
+            "support": 69,
+            "precision": 0.9857142857142858,
+            "recall": 1.0,
+            "f1": 0.9928057553956835,
+            "auc": 0.43478260869565216,
+            "tp": 69,
+            "fp": 1,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Caries",
+            "support": 34,
+            "precision": 0.48484848484848486,
+            "recall": 0.9411764705882353,
+            "f1": 0.64,
+            "auc": 0.5310457516339869,
+            "tp": 32,
+            "fp": 34,
+            "tn": 2,
+            "fn": 2
+          },
+          {
+            "class": "Impacted Teeth",
+            "support": 26,
+            "precision": 0.37142857142857144,
+            "recall": 1.0,
+            "f1": 0.5416666666666666,
+            "auc": 0.5786713286713286,
+            "tp": 26,
+            "fp": 44,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Infection",
+            "support": 9,
+            "precision": 0.10909090909090909,
+            "recall": 0.6666666666666666,
+            "f1": 0.1875,
+            "auc": 0.6375227686703095,
+            "tp": 6,
+            "fp": 49,
+            "tn": 12,
+            "fn": 3
+          },
+          {
+            "class": "Fractured Teeth",
+            "support": 4,
+            "precision": 0.037037037037037035,
+            "recall": 0.25,
+            "f1": 0.06451612903225806,
+            "auc": 0.33333333333333337,
+            "tp": 1,
+            "fp": 26,
+            "tn": 40,
+            "fn": 3
+          }
+        ],
+        "macro_f1": 0.48529771021892165,
+        "mean_auc": 0.5030711582009222,
+        "hamming_loss": 0.46285714285714286,
+        "subset_accuracy": 0.0,
+        "threshold": 0.5
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.8674913278545242,
+      "val": {
+        "per_class": [
+          {
+            "class": "Healthy Teeth",
+            "support": 69,
+            "precision": 0.9857142857142858,
+            "recall": 1.0,
+            "f1": 0.9928057553956835,
+            "auc": 0.6811594202898551,
+            "tp": 69,
+            "fp": 1,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Caries",
+            "support": 34,
+            "precision": 0.4857142857142857,
+            "recall": 1.0,
+            "f1": 0.6538461538461539,
+            "auc": 0.5506535947712419,
+            "tp": 34,
+            "fp": 36,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Impacted Teeth",
+            "support": 26,
+            "precision": 0.37142857142857144,
+            "recall": 1.0,
+            "f1": 0.5416666666666666,
+            "auc": 0.5926573426573427,
+            "tp": 26,
+            "fp": 44,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Infection",
+            "support": 9,
+            "precision": 0.15,
+            "recall": 1.0,
+            "f1": 0.2608695652173913,
+            "auc": 0.6193078324225865,
+            "tp": 9,
+            "fp": 51,
+            "tn": 10,
+            "fn": 0
+          },
+          {
+            "class": "Fractured Teeth",
+            "support": 4,
+            "precision": 0.05263157894736842,
+            "recall": 0.25,
+            "f1": 0.08695652173913043,
+            "auc": 0.49242424242424243,
+            "tp": 1,
+            "fp": 18,
+            "tn": 48,
+            "fn": 3
+          }
+        ],
+        "macro_f1": 0.507228932573005,
+        "mean_auc": 0.5872404865130537,
+        "hamming_loss": 0.43714285714285717,
+        "subset_accuracy": 0.0,
+        "threshold": 0.5
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.8443350238972399,
+      "val": {
+        "per_class": [
+          {
+            "class": "Healthy Teeth",
+            "support": 69,
+            "precision": 0.9857142857142858,
+            "recall": 1.0,
+            "f1": 0.9928057553956835,
+            "auc": 0.7681159420289855,
+            "tp": 69,
+            "fp": 1,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Caries",
+            "support": 34,
+            "precision": 0.4857142857142857,
+            "recall": 1.0,
+            "f1": 0.6538461538461539,
+            "auc": 0.5947712418300654,
+            "tp": 34,
+            "fp": 36,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Impacted Teeth",
+            "support": 26,
+            "precision": 0.37142857142857144,
+            "recall": 1.0,
+            "f1": 0.5416666666666666,
+            "auc": 0.534965034965035,
+            "tp": 26,
+            "fp": 44,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Infection",
+            "support": 9,
+            "precision": 0.11764705882352941,
+            "recall": 0.6666666666666666,
+            "f1": 0.2,
+            "auc": 0.4663023679417122,
+            "tp": 6,
+            "fp": 45,
+            "tn": 16,
+            "fn": 3
+          },
+          {
+            "class": "Fractured Teeth",
+            "support": 4,
+            "precision": 0.14285714285714285,
+            "recall": 0.25,
+            "f1": 0.18181818181818182,
+            "auc": 0.7121212121212122,
+            "tp": 1,
+            "fp": 6,
+            "tn": 60,
+            "fn": 3
+          }
+        ],
+        "macro_f1": 0.5140273515453371,
+        "mean_auc": 0.615255159777402,
+        "hamming_loss": 0.3942857142857143,
+        "subset_accuracy": 0.0,
+        "threshold": 0.5
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.8228937452097973,
+      "val": {
+        "per_class": [
+          {
+            "class": "Healthy Teeth",
+            "support": 69,
+            "precision": 0.9857142857142858,
+            "recall": 1.0,
+            "f1": 0.9928057553956835,
+            "auc": 0.9420289855072463,
+            "tp": 69,
+            "fp": 1,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Caries",
+            "support": 34,
+            "precision": 0.4857142857142857,
+            "recall": 1.0,
+            "f1": 0.6538461538461539,
+            "auc": 0.7222222222222223,
+            "tp": 34,
+            "fp": 36,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Impacted Teeth",
+            "support": 26,
+            "precision": 0.37142857142857144,
+            "recall": 1.0,
+            "f1": 0.5416666666666666,
+            "auc": 0.45629370629370625,
+            "tp": 26,
+            "fp": 44,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Infection",
+            "support": 9,
+            "precision": 0.10810810810810811,
+            "recall": 0.4444444444444444,
+            "f1": 0.17391304347826086,
+            "auc": 0.6229508196721312,
+            "tp": 4,
+            "fp": 33,
+            "tn": 28,
+            "fn": 5
+          },
+          {
+            "class": "Fractured Teeth",
+            "support": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "auc": 0.8106060606060606,
+            "tp": 0,
+            "fp": 4,
+            "tn": 62,
+            "fn": 4
+          }
+        ],
+        "macro_f1": 0.4724463238773529,
+        "mean_auc": 0.7108203588602734,
+        "hamming_loss": 0.3628571428571429,
+        "subset_accuracy": 0.0,
+        "threshold": 0.5
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.8034149587872517,
+      "val": {
+        "per_class": [
+          {
+            "class": "Healthy Teeth",
+            "support": 69,
+            "precision": 0.9857142857142858,
+            "recall": 1.0,
+            "f1": 0.9928057553956835,
+            "auc": 0.463768115942029,
+            "tp": 69,
+            "fp": 1,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Caries",
+            "support": 34,
+            "precision": 0.4857142857142857,
+            "recall": 1.0,
+            "f1": 0.6538461538461539,
+            "auc": 0.7173202614379085,
+            "tp": 34,
+            "fp": 36,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Impacted Teeth",
+            "support": 26,
+            "precision": 0.37142857142857144,
+            "recall": 1.0,
+            "f1": 0.5416666666666666,
+            "auc": 0.6958041958041958,
+            "tp": 26,
+            "fp": 44,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Infection",
+            "support": 9,
+            "precision": 0.2647058823529412,
+            "recall": 1.0,
+            "f1": 0.4186046511627907,
+            "auc": 0.9562841530054645,
+            "tp": 9,
+            "fp": 25,
+            "tn": 36,
+            "fn": 0
+          },
+          {
+            "class": "Fractured Teeth",
+            "support": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "auc": 0.5454545454545455,
+            "tp": 0,
+            "fp": 2,
+            "tn": 64,
+            "fn": 4
+          }
+        ],
+        "macro_f1": 0.5213846454142589,
+        "mean_auc": 0.6757262543288286,
+        "hamming_loss": 0.32,
+        "subset_accuracy": 0.0,
+        "threshold": 0.5
+      }
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.7866588888398136,
+      "val": {
+        "per_class": [
+          {
+            "class": "Healthy Teeth",
+            "support": 69,
+            "precision": 0.9857142857142858,
+            "recall": 1.0,
+            "f1": 0.9928057553956835,
+            "auc": 0.2608695652173913,
+            "tp": 69,
+            "fp": 1,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Caries",
+            "support": 34,
+            "precision": 0.4857142857142857,
+            "recall": 1.0,
+            "f1": 0.6538461538461539,
+            "auc": 0.5800653594771241,
+            "tp": 34,
+            "fp": 36,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Impacted Teeth",
+            "support": 26,
+            "precision": 0.37142857142857144,
+            "recall": 1.0,
+            "f1": 0.5416666666666666,
+            "auc": 0.5646853146853147,
+            "tp": 26,
+            "fp": 44,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Infection",
+            "support": 9,
+            "precision": 0.2413793103448276,
+            "recall": 0.7777777777777778,
+            "f1": 0.3684210526315789,
+            "auc": 0.7668488160291438,
+            "tp": 7,
+            "fp": 22,
+            "tn": 39,
+            "fn": 2
+          },
+          {
+            "class": "Fractured Teeth",
+            "support": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "auc": 0.44696969696969696,
+            "tp": 0,
+            "fp": 0,
+            "tn": 66,
+            "fn": 4
+          }
+        ],
+        "macro_f1": 0.5113479257080165,
+        "mean_auc": 0.5238877504757341,
+        "hamming_loss": 0.31142857142857144,
+        "subset_accuracy": 0.0,
+        "threshold": 0.5
+      }
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.7730461473924568,
+      "val": {
+        "per_class": [
+          {
+            "class": "Healthy Teeth",
+            "support": 69,
+            "precision": 0.9857142857142858,
+            "recall": 1.0,
+            "f1": 0.9928057553956835,
+            "auc": 0.6956521739130435,
+            "tp": 69,
+            "fp": 1,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Caries",
+            "support": 34,
+            "precision": 0.4857142857142857,
+            "recall": 1.0,
+            "f1": 0.6538461538461539,
+            "auc": 0.6029411764705882,
+            "tp": 34,
+            "fp": 36,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Impacted Teeth",
+            "support": 26,
+            "precision": 0.37142857142857144,
+            "recall": 1.0,
+            "f1": 0.5416666666666666,
+            "auc": 0.5332167832167832,
+            "tp": 26,
+            "fp": 44,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Infection",
+            "support": 9,
+            "precision": 0.07692307692307693,
+            "recall": 0.2222222222222222,
+            "f1": 0.11428571428571428,
+            "auc": 0.43715846994535523,
+            "tp": 2,
+            "fp": 24,
+            "tn": 37,
+            "fn": 7
+          },
+          {
+            "class": "Fractured Teeth",
+            "support": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "auc": 0.26515151515151514,
+            "tp": 0,
+            "fp": 2,
+            "tn": 64,
+            "fn": 4
+          }
+        ],
+        "macro_f1": 0.46052085803884363,
+        "mean_auc": 0.5068240237394571,
+        "hamming_loss": 0.33714285714285713,
+        "subset_accuracy": 0.0,
+        "threshold": 0.5
+      }
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.7593268924448864,
+      "val": {
+        "per_class": [
+          {
+            "class": "Healthy Teeth",
+            "support": 69,
+            "precision": 0.9857142857142858,
+            "recall": 1.0,
+            "f1": 0.9928057553956835,
+            "auc": 0.9130434782608695,
+            "tp": 69,
+            "fp": 1,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Caries",
+            "support": 34,
+            "precision": 0.4857142857142857,
+            "recall": 1.0,
+            "f1": 0.6538461538461539,
+            "auc": 0.5947712418300654,
+            "tp": 34,
+            "fp": 36,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Impacted Teeth",
+            "support": 26,
+            "precision": 0.37142857142857144,
+            "recall": 1.0,
+            "f1": 0.5416666666666666,
+            "auc": 0.46153846153846156,
+            "tp": 26,
+            "fp": 44,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Infection",
+            "support": 9,
+            "precision": 0.2222222222222222,
+            "recall": 0.4444444444444444,
+            "f1": 0.2962962962962963,
+            "auc": 0.6830601092896175,
+            "tp": 4,
+            "fp": 14,
+            "tn": 47,
+            "fn": 5
+          },
+          {
+            "class": "Fractured Teeth",
+            "support": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "auc": 0.5303030303030303,
+            "tp": 0,
+            "fp": 0,
+            "tn": 66,
+            "fn": 4
+          }
+        ],
+        "macro_f1": 0.49692297444096,
+        "mean_auc": 0.6365432642444089,
+        "hamming_loss": 0.29714285714285715,
+        "subset_accuracy": 0.0,
+        "threshold": 0.5
+      }
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.7513359670179436,
+      "val": {
+        "per_class": [
+          {
+            "class": "Healthy Teeth",
+            "support": 69,
+            "precision": 0.9857142857142858,
+            "recall": 1.0,
+            "f1": 0.9928057553956835,
+            "auc": 0.9130434782608695,
+            "tp": 69,
+            "fp": 1,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Caries",
+            "support": 34,
+            "precision": 0.4857142857142857,
+            "recall": 1.0,
+            "f1": 0.6538461538461539,
+            "auc": 0.6143790849673203,
+            "tp": 34,
+            "fp": 36,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Impacted Teeth",
+            "support": 26,
+            "precision": 0.37142857142857144,
+            "recall": 1.0,
+            "f1": 0.5416666666666666,
+            "auc": 0.4737762237762238,
+            "tp": 26,
+            "fp": 44,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Infection",
+            "support": 9,
+            "precision": 0.1794871794871795,
+            "recall": 0.7777777777777778,
+            "f1": 0.2916666666666667,
+            "auc": 0.7340619307832422,
+            "tp": 7,
+            "fp": 32,
+            "tn": 29,
+            "fn": 2
+          },
+          {
+            "class": "Fractured Teeth",
+            "support": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "auc": 0.4242424242424242,
+            "tp": 0,
+            "fp": 0,
+            "tn": 66,
+            "fn": 4
+          }
+        ],
+        "macro_f1": 0.49599704851503407,
+        "mean_auc": 0.631900628406016,
+        "hamming_loss": 0.34,
+        "subset_accuracy": 0.0,
+        "threshold": 0.5
+      }
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.7384996823517673,
+      "val": {
+        "per_class": [
+          {
+            "class": "Healthy Teeth",
+            "support": 69,
+            "precision": 0.9857142857142858,
+            "recall": 1.0,
+            "f1": 0.9928057553956835,
+            "auc": 0.9710144927536232,
+            "tp": 69,
+            "fp": 1,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Caries",
+            "support": 34,
+            "precision": 0.4857142857142857,
+            "recall": 1.0,
+            "f1": 0.6538461538461539,
+            "auc": 0.5637254901960784,
+            "tp": 34,
+            "fp": 36,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Impacted Teeth",
+            "support": 26,
+            "precision": 0.37142857142857144,
+            "recall": 1.0,
+            "f1": 0.5416666666666666,
+            "auc": 0.493006993006993,
+            "tp": 26,
+            "fp": 44,
+            "tn": 0,
+            "fn": 0
+          },
+          {
+            "class": "Infection",
+            "support": 9,
+            "precision": 0.1935483870967742,
+            "recall": 0.6666666666666666,
+            "f1": 0.3,
+            "auc": 0.6703096539162112,
+            "tp": 6,
+            "fp": 25,
+            "tn": 36,
+            "fn": 3
+          },
+          {
+            "class": "Fractured Teeth",
+            "support": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "auc": 0.3712121212121212,
+            "tp": 0,
+            "fp": 2,
+            "tn": 64,
+            "fn": 4
+          }
+        ],
+        "macro_f1": 0.4976637151817007,
+        "mean_auc": 0.6138537502170054,
+        "hamming_loss": 0.32857142857142857,
+        "subset_accuracy": 0.0,
+        "threshold": 0.5
+      }
+    }
+  ]
+}

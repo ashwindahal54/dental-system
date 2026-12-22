@@ -1,0 +1,46 @@
+# YOLO / detection configuration (used from Phase 3 onward).
+seed: 42
+data_yaml: data/processed/yolo/data.yaml
+project: runs/detect
+run_name: yolo11n_dental
+
+# Models compared in Phase 3
+models:
+  - yolo11n.pt
+  - yolo11s.pt
+  - rtdetr-l.pt
+
+epochs: 100
+patience: 20
+batch: 16
+imgsz: 640
+optimizer: AdamW
+lr0: 0.001
+weight_decay: 0.0005
+cos_lr: true
+workers: 2
+device: cpu
+pretrained: true
+cache: false
+
+# Augmentation kept conservative and anatomy-aware
+augment:
+  hsv_h: 0.015
+  hsv_s: 0.5
+  hsv_v: 0.3
+  degrees: 5.0
+  translate: 0.05
+  scale: 0.2
+  shear: 0.0
+  perspective: 0.0
+  flipud: 0.0
+  fliplr: 0.5
+  mosaic: 0.5
+  mixup: 0.0
+  copy_paste: 0.0
+
+eval:
+  conf: 0.25
+  iou: 0.5
+  export_onnx: true
+  onnx_opset: 17
