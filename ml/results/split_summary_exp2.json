@@ -1,0 +1,32 @@
+{
+  "train": {
+    "images": 162,
+    "class_counts": {
+      "Caries": 85,
+      "Fractured_Teeth": 9,
+      "Healthy_Teeth": 159,
+      "Impacted_Teeth": 63,
+      "Infection": 17
+    }
+  },
+  "val": {
+    "images": 34,
+    "class_counts": {
+      "Caries": 17,
+      "Fractured_Teeth": 2,
+      "Healthy_Teeth": 32,
+      "Impacted_Teeth": 12,
+      "Infection": 3
+    }
+  },
+  "test": {
+    "images": 34,
+    "class_counts": {
+      "Caries": 17,
+      "Fractured_Teeth": 2,
+      "Healthy_Teeth": 32,
+      "Impacted_Teeth": 12,
+      "Infection": 3
+    }
+  }
+}

@@ -1,0 +1,131 @@
+Config: {"image_size": 384, "epochs": 30, "patience": 10, "freeze_epochs": 3, "head_lr": 0.0008, "backbone_lr": 2e-05, "weight_decay": 0.005, "dropout": 0.4, "pos_power": 0.25, "sampler_power": 0.1, "label_smoothing": 0.03, "crop_scale": [0.8, 1.0], "rotation": 10.0, "jitter": 0.15, "seed": 42, "mixup_alpha": 0.2, "tag": "exp4", "no_test": true}
+Using device: cpu
+Split summary: {
+  "train": {
+    "images": 162,
+    "class_counts": {
+      "Caries": 85,
+      "Fractured_Teeth": 9,
+      "Healthy_Teeth": 159,
+      "Impacted_Teeth": 63,
+      "Infection": 17
+    }
+  },
+  "val": {
+    "images": 34,
+    "class_counts": {
+      "Caries": 17,
+      "Fractured_Teeth": 2,
+      "Healthy_Teeth": 32,
+      "Impacted_Teeth": 12,
+      "Infection": 3
+    }
+  },
+  "test": {
+    "images": 34,
+    "class_counts": {
+      "Caries": 17,
+      "Fractured_Teeth": 2,
+      "Healthy_Teeth": 32,
+      "Impacted_Teeth": 12,
+      "Infection": 3
+    }
+  }
+}
+POS weights: {'Caries': 1.0, 'Fractured_Teeth': 2.0309998989105225, 'Healthy_Teeth': 1.0, 'Impacted_Teeth': 1.1200000047683716, 'Infection': 1.7089999914169312}
+Epoch 01/30 | train_loss=0.6248 val_loss=0.5094 val_macro_f1=0.5468 val_hamming=0.3235 | 13.6s
+Epoch 02/30 | train_loss=0.5021 val_loss=0.5390 val_macro_f1=0.6053 val_hamming=0.2765 | 13.0s
+Epoch 03/30 | train_loss=0.5106 val_loss=0.5205 val_macro_f1=0.6339 val_hamming=0.2824 | 12.7s
+Epoch 04/30 | train_loss=0.4654 val_loss=0.5126 val_macro_f1=0.6731 val_hamming=0.2176 | 37.8s
+Epoch 05/30 | train_loss=0.4747 val_loss=0.5070 val_macro_f1=0.6964 val_hamming=0.2471 | 35.7s
+Epoch 06/30 | train_loss=0.4596 val_loss=0.4845 val_macro_f1=0.7322 val_hamming=0.2353 | 35.8s
+Epoch 07/30 | train_loss=0.4952 val_loss=0.4977 val_macro_f1=0.7029 val_hamming=0.1882 | 35.5s
+Epoch 08/30 | train_loss=0.4602 val_loss=0.5265 val_macro_f1=0.6837 val_hamming=0.1882 | 35.5s
+Epoch 09/30 | train_loss=0.4565 val_loss=0.5220 val_macro_f1=0.7024 val_hamming=0.1765 | 35.0s
+Epoch 10/30 | train_loss=0.4495 val_loss=0.4826 val_macro_f1=0.6939 val_hamming=0.1824 | 35.3s
+Epoch 11/30 | train_loss=0.4036 val_loss=0.4875 val_macro_f1=0.7023 val_hamming=0.1706 | 35.8s
+Epoch 12/30 | train_loss=0.4415 val_loss=0.4953 val_macro_f1=0.7287 val_hamming=0.1529 | 36.3s
+Epoch 13/30 | train_loss=0.4059 val_loss=0.5092 val_macro_f1=0.7115 val_hamming=0.1588 | 35.9s
+Epoch 14/30 | train_loss=0.4078 val_loss=0.5174 val_macro_f1=0.7115 val_hamming=0.1588 | 35.1s
+Epoch 15/30 | train_loss=0.4087 val_loss=0.5198 val_macro_f1=0.7115 val_hamming=0.1588 | 35.9s
+Epoch 16/30 | train_loss=0.3892 val_loss=0.5172 val_macro_f1=0.7115 val_hamming=0.1588 | 35.4s
+Early stopping at epoch 16 (best epoch 6)
+
+Best epoch: 6 | thresholds={'Caries': 0.05, 'Fractured_Teeth': 0.2, 'Healthy_Teeth': 0.05, 'Impacted_Teeth': 0.38, 'Infection': 0.25}
+
+=== Validation ===
+{
+  "samples": 34,
+  "exact_match_ratio": 0.1765,
+  "hamming_loss": 0.2353,
+  "micro_f1": 0.7619,
+  "macro_f1": 0.7322,
+  "weighted_f1": 0.7999,
+  "micro_precision": 0.6275,
+  "micro_recall": 0.9697,
+  "macro_precision": 0.7657,
+  "macro_recall": 0.8333,
+  "classification_report_text": "                 precision    recall  f1-score   support\n\n         Caries       0.50      1.00      0.67        17\nFractured_Teeth       1.00      0.50      0.67         2\n  Healthy_Teeth       0.94      1.00      0.97        32\n Impacted_Teeth       0.39      1.00      0.56        12\n      Infection       1.00      0.67      0.80         3\n\n      micro avg       0.63      0.97      0.76        66\n      macro avg       0.77      0.83      0.73        66\n   weighted avg       0.73      0.97      0.80        66\n    samples avg       0.63      0.98      0.74        66\n",
+  "per_class": {
+    "Caries": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6667,
+      "average_precision": 0.6271,
+      "support": 17,
+      "tp": 17,
+      "fp": 17,
+      "fn": 0,
+      "tn": 0,
+      "threshold": 0.05
+    },
+    "Fractured_Teeth": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6667,
+      "average_precision": 0.5333,
+      "support": 2,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "tn": 32,
+      "threshold": 0.2
+    },
+    "Healthy_Teeth": {
+      "precision": 0.9412,
+      "recall": 1.0,
+      "f1": 0.9697,
+      "average_precision": 0.9902,
+      "support": 32,
+      "tp": 32,
+      "fp": 2,
+      "fn": 0,
+      "tn": 0,
+      "threshold": 0.05
+    },
+    "Impacted_Teeth": {
+      "precision": 0.3871,
+      "recall": 1.0,
+      "f1": 0.5581,
+      "average_precision": 0.3851,
+      "support": 12,
+      "tp": 12,
+      "fp": 19,
+      "fn": 0,
+      "tn": 3,
+      "threshold": 0.38
+    },
+    "Infection": {
+      "precision": 1.0,
+      "recall": 0.6667,
+      "f1": 0.8,
+      "average_precision": 0.7167,
+      "support": 3,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "tn": 31,
+      "threshold": 0.25
+    }
+  }
+}

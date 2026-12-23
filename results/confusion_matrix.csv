@@ -1,6 +1,0 @@
-true_label,Caries,Healthy_Teeth,Fractured_Teeth,Impacted_Teeth,Infection
-Caries,0,3,0,16,0
-Healthy_Teeth,0,9,0,23,2
-Fractured_Teeth,0,0,0,3,0
-Impacted_Teeth,0,3,0,11,0
-Infection,0,1,0,3,0

@@ -1,0 +1,139 @@
+{
+  "model_version": "1.0",
+  "architecture": "efficientnet_b0",
+  "task": "multilabel",
+  "thresholds": {
+    "Caries": 0.42,
+    "Fractured_Teeth": 0.23,
+    "Healthy_Teeth": 0.05,
+    "Impacted_Teeth": 0.48,
+    "Infection": 0.41
+  },
+  "validation": {
+    "samples": 34,
+    "exact_match_ratio": 0.3824,
+    "hamming_loss": 0.1471,
+    "micro_f1": 0.8252,
+    "macro_f1": 0.7689,
+    "weighted_f1": 0.8343,
+    "micro_precision": 0.7662,
+    "micro_recall": 0.8939,
+    "macro_precision": 0.8549,
+    "macro_recall": 0.7549,
+    "classification_report_text": "                 precision    recall  f1-score   support\n\n         Caries       0.53      0.94      0.68        17\nFractured_Teeth       1.00      0.50      0.67         2\n  Healthy_Teeth       0.94      1.00      0.97        32\n Impacted_Teeth       0.80      0.67      0.73        12\n      Infection       1.00      0.67      0.80         3\n\n      micro avg       0.77      0.89      0.83        66\n      macro avg       0.85      0.75      0.77        66\n   weighted avg       0.81      0.89      0.83        66\n    samples avg       0.78      0.92      0.81        66\n",
+    "per_class": {
+      "Caries": {
+        "precision": 0.5333,
+        "recall": 0.9412,
+        "f1": 0.6809,
+        "average_precision": 0.6295,
+        "support": 17,
+        "tp": 16,
+        "fp": 14,
+        "fn": 1,
+        "tn": 3,
+        "threshold": 0.42
+      },
+      "Fractured_Teeth": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "average_precision": 0.5333,
+        "support": 2,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "tn": 32,
+        "threshold": 0.23
+      },
+      "Healthy_Teeth": {
+        "precision": 0.9412,
+        "recall": 1.0,
+        "f1": 0.9697,
+        "average_precision": 0.9897,
+        "support": 32,
+        "tp": 32,
+        "fp": 2,
+        "fn": 0,
+        "tn": 0,
+        "threshold": 0.05
+      },
+      "Impacted_Teeth": {
+        "precision": 0.8,
+        "recall": 0.6667,
+        "f1": 0.7273,
+        "average_precision": 0.5439,
+        "support": 12,
+        "tp": 8,
+        "fp": 2,
+        "fn": 4,
+        "tn": 20,
+        "threshold": 0.48
+      },
+      "Infection": {
+        "precision": 1.0,
+        "recall": 0.6667,
+        "f1": 0.8,
+        "average_precision": 0.7167,
+        "support": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "tn": 31,
+        "threshold": 0.41
+      }
+    },
+    "multilabel_confusion_matrix": [
+      [
+        [
+          3,
+          14
+        ],
+        [
+          1,
+          16
+        ]
+      ],
+      [
+        [
+          32,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      [
+        [
+          20,
+          2
+        ],
+        [
+          4,
+          8
+        ]
+      ],
+      [
+        [
+          31,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    ]
+  }
+}

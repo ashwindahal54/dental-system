@@ -1,0 +1,145 @@
+Config: {"image_size": 320, "epochs": 40, "patience": 12, "freeze_epochs": 5, "head_lr": 0.0006, "backbone_lr": 1e-05, "weight_decay": 0.01, "dropout": 0.4, "pos_power": 0.15, "sampler_power": 0.1, "label_smoothing": 0.05, "crop_scale": [0.8, 1.0], "rotation": 12.0, "jitter": 0.18, "seed": 7, "tag": "exp3", "no_test": true}
+Using device: cpu
+Split summary: {
+  "train": {
+    "images": 162,
+    "class_counts": {
+      "Caries": 85,
+      "Fractured_Teeth": 9,
+      "Healthy_Teeth": 159,
+      "Impacted_Teeth": 63,
+      "Infection": 17
+    }
+  },
+  "val": {
+    "images": 34,
+    "class_counts": {
+      "Caries": 17,
+      "Fractured_Teeth": 2,
+      "Healthy_Teeth": 32,
+      "Impacted_Teeth": 12,
+      "Infection": 3
+    }
+  },
+  "test": {
+    "images": 34,
+    "class_counts": {
+      "Caries": 17,
+      "Fractured_Teeth": 2,
+      "Healthy_Teeth": 32,
+      "Impacted_Teeth": 12,
+      "Infection": 3
+    }
+  }
+}
+POS weights: {'Caries': 1.0, 'Fractured_Teeth': 1.5299999713897705, 'Healthy_Teeth': 1.0, 'Impacted_Teeth': 1.0700000524520874, 'Infection': 1.378999948501587}
+Epoch 01/40 | train_loss=0.6511 val_loss=0.5281 val_macro_f1=0.5188 val_hamming=0.4471 | 11.2s
+Epoch 02/40 | train_loss=0.5118 val_loss=0.4818 val_macro_f1=0.5497 val_hamming=0.4235 | 10.1s
+Epoch 03/40 | train_loss=0.4923 val_loss=0.4756 val_macro_f1=0.5735 val_hamming=0.3706 | 9.9s
+Epoch 04/40 | train_loss=0.4817 val_loss=0.4866 val_macro_f1=0.6057 val_hamming=0.3765 | 9.3s
+Epoch 05/40 | train_loss=0.4744 val_loss=0.4864 val_macro_f1=0.6024 val_hamming=0.3765 | 9.4s
+Epoch 06/40 | train_loss=0.4493 val_loss=0.4829 val_macro_f1=0.6034 val_hamming=0.3765 | 27.3s
+Epoch 07/40 | train_loss=0.4127 val_loss=0.4792 val_macro_f1=0.6041 val_hamming=0.3941 | 26.6s
+Epoch 08/40 | train_loss=0.4284 val_loss=0.4785 val_macro_f1=0.6100 val_hamming=0.3824 | 26.8s
+Epoch 09/40 | train_loss=0.4168 val_loss=0.4822 val_macro_f1=0.6021 val_hamming=0.3588 | 26.6s
+Epoch 10/40 | train_loss=0.4300 val_loss=0.4811 val_macro_f1=0.6194 val_hamming=0.3412 | 26.9s
+Epoch 11/40 | train_loss=0.3964 val_loss=0.4847 val_macro_f1=0.6092 val_hamming=0.3059 | 27.0s
+Epoch 12/40 | train_loss=0.4192 val_loss=0.4853 val_macro_f1=0.6264 val_hamming=0.3353 | 26.8s
+Epoch 13/40 | train_loss=0.4225 val_loss=0.4916 val_macro_f1=0.6264 val_hamming=0.3353 | 26.9s
+Epoch 14/40 | train_loss=0.3947 val_loss=0.4818 val_macro_f1=0.6133 val_hamming=0.3118 | 26.5s
+Epoch 15/40 | train_loss=0.3741 val_loss=0.4864 val_macro_f1=0.6172 val_hamming=0.3118 | 27.3s
+Epoch 16/40 | train_loss=0.4045 val_loss=0.4755 val_macro_f1=0.6287 val_hamming=0.2765 | 26.9s
+Epoch 17/40 | train_loss=0.4165 val_loss=0.4785 val_macro_f1=0.6378 val_hamming=0.2588 | 27.0s
+Epoch 18/40 | train_loss=0.3845 val_loss=0.4883 val_macro_f1=0.6526 val_hamming=0.3000 | 27.1s
+Epoch 19/40 | train_loss=0.3334 val_loss=0.4850 val_macro_f1=0.6286 val_hamming=0.2941 | 27.0s
+Epoch 20/40 | train_loss=0.3828 val_loss=0.4801 val_macro_f1=0.6360 val_hamming=0.2588 | 26.6s
+Epoch 21/40 | train_loss=0.3444 val_loss=0.4856 val_macro_f1=0.6412 val_hamming=0.2529 | 26.7s
+Epoch 22/40 | train_loss=0.3878 val_loss=0.4875 val_macro_f1=0.6027 val_hamming=0.2765 | 27.1s
+Epoch 23/40 | train_loss=0.3662 val_loss=0.4831 val_macro_f1=0.6387 val_hamming=0.2647 | 27.4s
+Epoch 24/40 | train_loss=0.3390 val_loss=0.4815 val_macro_f1=0.6385 val_hamming=0.2647 | 27.1s
+Epoch 25/40 | train_loss=0.3207 val_loss=0.4848 val_macro_f1=0.6406 val_hamming=0.2588 | 26.7s
+Epoch 26/40 | train_loss=0.3504 val_loss=0.4813 val_macro_f1=0.6406 val_hamming=0.2588 | 27.5s
+Epoch 27/40 | train_loss=0.3242 val_loss=0.4832 val_macro_f1=0.6406 val_hamming=0.2588 | 26.5s
+Epoch 28/40 | train_loss=0.3510 val_loss=0.4851 val_macro_f1=0.6339 val_hamming=0.2647 | 26.8s
+Epoch 29/40 | train_loss=0.3092 val_loss=0.4864 val_macro_f1=0.6360 val_hamming=0.2412 | 26.3s
+Epoch 30/40 | train_loss=0.3307 val_loss=0.4876 val_macro_f1=0.6360 val_hamming=0.2412 | 26.8s
+Early stopping at epoch 30 (best epoch 18)
+
+Best epoch: 18 | thresholds={'Caries': 0.05, 'Fractured_Teeth': 0.16, 'Healthy_Teeth': 0.05, 'Impacted_Teeth': 0.44, 'Infection': 0.11}
+
+=== Validation ===
+{
+  "samples": 34,
+  "exact_match_ratio": 0.1471,
+  "hamming_loss": 0.3,
+  "micro_f1": 0.7119,
+  "macro_f1": 0.6526,
+  "weighted_f1": 0.7946,
+  "micro_precision": 0.5676,
+  "micro_recall": 0.9545,
+  "macro_precision": 0.5509,
+  "macro_recall": 0.9,
+  "classification_report_text": "                 precision    recall  f1-score   support\n\n         Caries       0.50      1.00      0.67        17\nFractured_Teeth       0.67      1.00      0.80         2\n  Healthy_Teeth       0.94      1.00      0.97        32\n Impacted_Teeth       0.56      0.83      0.67        12\n      Infection       0.09      0.67      0.16         3\n\n      micro avg       0.57      0.95      0.71        66\n      macro avg       0.55      0.90      0.65        66\n   weighted avg       0.71      0.95      0.79        66\n    samples avg       0.60      0.96      0.70        66\n",
+  "per_class": {
+    "Caries": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6667,
+      "average_precision": 0.4661,
+      "support": 17,
+      "tp": 17,
+      "fp": 17,
+      "fn": 0,
+      "tn": 0,
+      "threshold": 0.05
+    },
+    "Fractured_Teeth": {
+      "precision": 0.6667,
+      "recall": 1.0,
+      "f1": 0.8,
+      "average_precision": 0.8333,
+      "support": 2,
+      "tp": 2,
+      "fp": 1,
+      "fn": 0,
+      "tn": 31,
+      "threshold": 0.16
+    },
+    "Healthy_Teeth": {
+      "precision": 0.9412,
+      "recall": 1.0,
+      "f1": 0.9697,
+      "average_precision": 0.9824,
+      "support": 32,
+      "tp": 32,
+      "fp": 2,
+      "fn": 0,
+      "tn": 0,
+      "threshold": 0.05
+    },
+    "Impacted_Teeth": {
+      "precision": 0.5556,
+      "recall": 0.8333,
+      "f1": 0.6667,
+      "average_precision": 0.71,
+      "support": 12,
+      "tp": 10,
+      "fp": 8,
+      "fn": 2,
+      "tn": 14,
+      "threshold": 0.44
+    },
+    "Infection": {
+      "precision": 0.0909,
+      "recall": 0.6667,
+      "f1": 0.16,
+      "average_precision": 0.0841,
+      "support": 3,
+      "tp": 2,
+      "fp": 20,
+      "fn": 1,
+      "tn": 11,
+      "threshold": 0.11
+    }
+  }
+}
